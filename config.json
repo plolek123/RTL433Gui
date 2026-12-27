@@ -1,0 +1,19 @@
+{
+  "rtl433_exe": "C:\\Program Files\\PothosSDR\\bin\\rtl_433-rtlsdr-soapysdr.exe",
+  "freq": "433.92 MHz (Czujniki pogody, bramy, piloty)",
+  "hopping_enabled": false,
+  "hop_freqs": [
+    "433.92M",
+    "868.3M"
+  ],
+  "hop_custom_freqs": "",
+  "hop_interval": 15,
+  "sample_rate": "2000k",
+  "biast": true,
+  "auto_gain": false,
+  "rfgr": 2,
+  "ifgr": 35,
+  "level": true,
+  "autoscroll": true,
+  "convert_f_to_c": true
+}
